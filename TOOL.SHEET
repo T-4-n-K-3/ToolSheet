@@ -1305,6 +1305,7 @@ Whether you're a seasoned security researcher looking for complex challenges or 
 
 - httpanalizer: analizador de vulnerabilidades a sitios web -> otras: achilles, ZAP, Acunetix, Nikto
 - Nessus: analizador de vulnerabilidades en general
+- BloodCat: A tool for collecting publicly exposed network cameras, with support for specifying country and region. 
 - SARA: analizador de seguridad de un sistema
 - FOCA: es una herramienta utilizada principalmente para encontrar metadatos e información oculta en los documentos que examina. Estos documentos pueden estar en páginas web, y con FOCA se pueden descargar y analizar.Tambien se puede utilizar para busqueda de DNS, test de penetración y mas cosas que aparecen en [http://www.elevenpaths.com/es/foca-market](http://www.elevenpaths.com/es/foca-market)
 - LiveCD ophcrack: para obtener las contraseñas de un sistema Windows
